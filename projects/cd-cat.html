@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CD-CAT — Cognitive-Diagnostic Computerized Adaptive Testing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Newsreader:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html">Amirreza Mehrabi</a></div>
+      <nav>
+        <a href="../index.html#projects">All Projects</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-study-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#projects">← Back to projects</a>
+        <h1>CD-CAT — Cognitive-Diagnostic Computerized Adaptive Testing</h1>
+        <p class="tagline">Shrinking diagnostic assessments by 30–35% while preserving skill mastery insights through an RL-governed adaptive testing engine.</p>
+        <dl class="case-study-meta">
+          <div class="meta-block">
+            <dt>Role</dt>
+            <dd>Modeling lead, platform architect, first author</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Timeline</dt>
+            <dd>2023 – present</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Toolkit</dt>
+            <dd>Python, R, PyTorch, PPO, FastAPI, Triton, Dagster, dbt</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Partners</dt>
+            <dd>Purdue Learning Engineering, LASSO, ASEE & NCME collaborators</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Problem space</h2>
+        <p>Traditional cognitive-diagnostic tests require long item banks to capture latent skill mastery. That friction encourages infrequent administration and limits the feedback loop between instructors and learners. My charge: build an adaptive testing system that keeps the interpretability of CDMs but dramatically reduces seat time and automates the validity checks institutions need.</p>
+        <ul>
+          <li>Diagnose mastery across 12+ skills per course without relying on global proficiency scores.</li>
+          <li>Guarantee content balance, blueprint coverage, and fairness across demographic slices.</li>
+          <li>Deliver decision-ready reports to instructors and researchers with transparent evidence.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>System architecture</h2>
+        <p>The CD-CAT engine models item selection as a Markov Decision Process. A PPO policy learns to choose the next question given the learner’s diagnostic state, while attention-augmented Performance Factor Analysis estimates skill mastery in real time.</p>
+        <ul>
+          <li><strong>Diagnostic state estimation:</strong> Hybrid IRT/CDM representation with recency-aware attention highlights skill–item salience and manages cold-start items.</li>
+          <li><strong>Policy optimization:</strong> PPO is constrained via Lagrangian penalties to enforce blueprint coverage, item exposure, and content balancing.</li>
+          <li><strong>Validity guardrails:</strong> Calibration pipelines run DIF, reliability, and fairness checks nightly; failing items trigger quarantine workflows.</li>
+          <li><strong>Delivery stack:</strong> The service runs as FastAPI endpoints on Triton inference servers with Dagster scheduling data refreshes and dbt modeling audit trails.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Experimentation & evaluation</h2>
+        <p>Before deployment, the policy was stress-tested across simulated and historical cohorts. Evaluation harnesses replay learner trajectories to measure accuracy, time-on-test, and calibration.</p>
+        <ul>
+          <li>Benchmarked item reductions of <strong>30–35%</strong> while maintaining diagnostic fidelity (RMSE &lt; 0.08 across skill mastery estimates).</li>
+          <li>Reliability exceeded 0.85 across subskills with no statistically significant DIF across primary demographic slices.</li>
+          <li>Stop rules tuned to keep false mastery below 3% while minimizing time-to-classification.</li>
+          <li>Golden-set replay surfaces drift; nightly alerts flag item banks requiring re-calibration.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Deployment & reporting</h2>
+        <p>The adaptive engine is paired with instructor dashboards and learner reports. Reports detail mastery probabilities, misconception trajectories, and recommended next actions—all exportable for LMS ingestion.</p>
+        <ul>
+          <li>FastAPI gateway exposes scoring, blueprint compliance, and reporting endpoints secured with institution-level auth.</li>
+          <li>Monitoring captures latency, calibration drift, and fairness metrics, piping them into Superset dashboards.</li>
+          <li>Automated PDF reports summarize mastery states, evidence items, and recommended remediation sequences.</li>
+          <li>Evaluation notebooks and structured logs ensure reproducibility for research partners and IRB reviews.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Outcomes & recognition</h2>
+        <ul>
+          <li><strong>Frontiers in Education (2024):</strong> Published the attention-enhanced PFA methodology powering the system.</li>
+          <li><strong>PRPER (2024):</strong> Documented LASSO deployment, showing equity-preserving score reductions.</li>
+          <li><strong>ASEE 2024:</strong> Presented partial vs. full mastery tooling and cognitive fatigue implications.</li>
+          <li><strong>Springer (IMPS 2023 chapter):</strong> Detailed maximum-likelihood refinements adopted in production.</li>
+        </ul>
+        <p>Today the CD-CAT platform anchors multiple research collaborations, informs policy discussions on diagnostic assessment, and powers A/B testing for new tutoring interventions.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <script>document.write(new Date().getFullYear())</script> Amirreza Mehrabi</div>
+  </footer>
+</body>
+</html>

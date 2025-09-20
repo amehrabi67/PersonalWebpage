@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Misconception Diagnostics & Q-matrix Optimization</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Newsreader:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html">Amirreza Mehrabi</a></div>
+      <nav>
+        <a href="../index.html#projects">All Projects</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-study-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#projects">← Back to projects</a>
+        <h1>Misconception diagnostics & Q-matrix optimization</h1>
+        <p class="tagline">Sequencing diagnostic models to trace misconception transitions and stabilize Q-matrix mappings across semesters.</p>
+        <dl class="case-study-meta">
+          <div class="meta-block">
+            <dt>Role</dt>
+            <dd>Modeling lead, research author</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Timeline</dt>
+            <dd>2023 – present</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Toolkit</dt>
+            <dd>Python, R, Sequential CDMs, Association Rule Mining, Dagster, Superset</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Partners</dt>
+            <dd>Engineering education faculty, NCME & AERA collaborators</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Motivation</h2>
+        <p>Adaptive tests and tutors rely on precise mappings between items and latent skills. Misconceptions evolve over time, yet many Q-matrices remain static or anecdotal. We built a modeling suite that tracks misconception transitions and recalibrates skill mappings with reproducible evidence.</p>
+        <ul>
+          <li>Capture how learners move between misconception states across multiple assessments.</li>
+          <li>Stabilize Q-matrix assignments across semesters without rewriting item banks from scratch.</li>
+          <li>Feed updated mappings directly into CD-CAT, tutor agents, and remediation services.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Modeling suite</h2>
+        <ul>
+          <li>Sequential diagnostic models (Hidden Markov CDMs, temporal DINA variants) learn transition probabilities between misconception states.</li>
+          <li>Association rule mining identifies stable item–skill relationships by analyzing co-occurrence patterns across consecutive forms.</li>
+          <li>Bootstrap sampling quantifies uncertainty, highlighting items needing expert review.</li>
+          <li>Dagster orchestrates data refresh, while Superset dashboards visualize misconception trajectories.</li>
+        </ul>
+        <p>Every release ships with notebooks and reproducibility packs so faculty can audit the evolution of mappings.</p>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Applications & impact</h2>
+        <ul>
+          <li>Improved early detection of fragile mastery, enabling tutors to schedule targeted probes.</li>
+          <li>Reduced manual Q-matrix revision time by 60%, freeing faculty for higher-order content design.</li>
+          <li>Insights inform NCME 2025 and AERA 2025 guidelines on adaptive assessment practice.</li>
+          <li>Feeds CD-CAT and agentic tutor systems with more stable mappings, boosting mastery accuracy.</li>
+        </ul>
+        <p>The diagnostics suite keeps adaptive systems grounded in evidence-based skill maps that evolve with learners—not assumptions.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <script>document.write(new Date().getFullYear())</script> Amirreza Mehrabi</div>
+  </footer>
+</body>
+</html>

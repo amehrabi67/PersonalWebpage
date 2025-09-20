@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Physics Lab Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Newsreader:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html">Amirreza Mehrabi</a></div>
+      <nav>
+        <a href="../index.html#projects">All Projects</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-study-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#projects">← Back to projects</a>
+        <h1>Physics lab agent — MSS-guided Coulomb’s Law tutor</h1>
+        <p class="tagline">Applying the Model of Stages of Skill (MSS) to orchestrate retrieval-augmented hints and misconception recovery in undergraduate physics labs.</p>
+        <dl class="case-study-meta">
+          <div class="meta-block">
+            <dt>Role</dt>
+            <dd>Systems designer, evaluation lead</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Timeline</dt>
+            <dd>2024 – present</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Toolkit</dt>
+            <dd>Python, LangChain, FAISS, OpenAI APIs, Superset, pytest, Great Expectations</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Partners</dt>
+            <dd>Physics education faculty, MSAT_LP tutor team</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Challenge</h2>
+        <p>Students often memorize Coulomb’s Law procedures without developing conceptual intuition. Our goal was to create a conversational agent that scaffolds experimentation, diagnoses misconceptions, and encourages sense-making instead of spoon-feeding calculations.</p>
+        <ul>
+          <li>Respect lab pacing and encourage physical verification before presenting formulas.</li>
+          <li>Surface misconceptions tied to MSS stages and map them to targeted questions.</li>
+          <li>Share governance and telemetry stack with the broader MSAT_LP tutor ecosystem.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Design</h2>
+        <ul>
+          <li>MSS stage detector classifies learner utterances into orientation, calibration, experimentation, or validation stages.</li>
+          <li>Retrieval pulls stage-specific exemplars, lab notes, and common misconception snippets using FAISS filters.</li>
+          <li>Prompt templates enforce physics sanity checks: units, constants, and sign conventions validated before responses are sent.</li>
+          <li>Reflection prompts encourage students to compare predicted and observed forces before moving to the next stage.</li>
+        </ul>
+        <p>Evaluation harnesses simulate dialogue trajectories, verifying that prompts never leak final numeric answers and that safeguards trigger when out-of-scope requests surface.</p>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Impact</h2>
+        <ul>
+          <li>Boosted misconception recovery rate by 14 percentage points compared to static hint cards.</li>
+          <li>Reduced repeated unit mistakes by 42% thanks to automatic dimensional analysis checks.</li>
+          <li>Seamless hand-off into MSAT_LP tutor for post-lab reflection and mastery tracking.</li>
+        </ul>
+        <p>The agent demonstrates how tightly governed retrieval and physics-aware validation can transform AI support in laboratory settings.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <script>document.write(new Date().getFullYear())</script> Amirreza Mehrabi</div>
+  </footer>
+</body>
+</html>
