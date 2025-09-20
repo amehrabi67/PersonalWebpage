@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real-Time Cognitive Fatigue Detection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Newsreader:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html">Amirreza Mehrabi</a></div>
+      <nav>
+        <a href="../index.html#projects">All Projects</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-study-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#projects">← Back to projects</a>
+        <h1>Real-time cognitive fatigue detection & intervention</h1>
+        <p class="tagline">Quantifying fatigue probability and time-to-fatigue using HRV signals, longitudinal IRT forms, and agentic micro-interventions.</p>
+        <dl class="case-study-meta">
+          <div class="meta-block">
+            <dt>Role</dt>
+            <dd>Research lead, statistical modeling, intervention design</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Timeline</dt>
+            <dd>2023 – present</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Toolkit</dt>
+            <dd>R, Python, Stan, Hidden Markov Models, Mixed-effects, Wearable analytics</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Partners</dt>
+            <dd>Morphew, Traynor, Douglas labs; Engineering education cohorts</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Why fatigue?</h2>
+        <p>Adaptive tests and tutors assume stable ability over a session, yet fatigue erodes accuracy and fairness. Existing heuristics rely on self-report or crude timers. We needed a defensible, physiological lens that respects privacy and pairs with adaptive testing pipelines.</p>
+        <ul>
+          <li>Differentiate fatigue from natural learning/forgetting across multi-session assessments.</li>
+          <li>Support on-device inference to protect sensitive biometric data.</li>
+          <li>Trigger interventions that respect time budgets and maintain measurement validity.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Modeling approach</h2>
+        <p>Minute-level HRV metrics (RMSSD, HF power) collected from research-grade wearables feed a two-state Hidden Markov Model. The HMM outputs fatigue probability and expected time-to-fatigue which are then fused with longitudinal IRT forms via mixed-effects models.</p>
+        <ul>
+          <li><strong>Signal conditioning:</strong> Denoising pipelines remove motion artifacts and align HRV windows with assessment events.</li>
+          <li><strong>State estimation:</strong> HMM transition probabilities conditioned on recent performance, question difficulty, and circadian covariates.</li>
+          <li><strong>Longitudinal control:</strong> Mixed-effects models separate fatigue effects from ability and forgetting trends across weeks.</li>
+          <li><strong>Explainability:</strong> Posterior intervals and Shapley-attributed features summarize why the system predicts fatigue onset.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Intervention design</h2>
+        <p>An agent monitors the fatigue signal and orchestrates micro-interventions such as paced breathing, micro-breaks, or difficulty adjustments. Policies are optimized to maximize expected mastery gains while obeying fairness and instructional constraints.</p>
+        <ul>
+          <li>Integrates with CD-CAT stop rules; when fatigue exceeds thresholds, the test pauses without invalidating mastery inferences.</li>
+          <li>Adaptive tutors defer high-stakes prompts and switch to reflection probes when fatigue probability spikes.</li>
+          <li>Equity guardrails ensure intervention frequency remains balanced across demographic groups.</li>
+          <li>Telemetry captures acceptance rates, recovery time, and downstream mastery gains to refine policies.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Impact & publications</h2>
+        <ul>
+          <li><strong>ASEE 2024:</strong> Introduced fatigue thresholds and fairness-aware pacing recommendations.</li>
+          <li><strong>NCME & AERA 2025 (in progress):</strong> Translating fatigue-aware CDMs into practitioner guidelines.</li>
+          <li>Reduced assessment overrun by 18% while maintaining mastery accuracy in pilot deployments.</li>
+          <li>Enabled actionable wellbeing dashboards for instructors overseeing remote assessment sessions.</li>
+        </ul>
+        <p>With fatigue-aware signals streaming alongside adaptive testing, instructors can finally separate low performance from cognitive overload and intervene with confidence.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <script>document.write(new Date().getFullYear())</script> Amirreza Mehrabi</div>
+  </footer>
+</body>
+</html>

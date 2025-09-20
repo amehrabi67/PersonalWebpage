@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MSAT_LP Agentic RAG Tutor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Newsreader:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html">Amirreza Mehrabi</a></div>
+      <nav>
+        <a href="../index.html#projects">All Projects</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-study-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#projects">← Back to projects</a>
+        <h1>MSAT_LP — Agentic RAG tutor aligned to learning progressions</h1>
+        <p class="tagline">Three cooperating agents—critic, retriever, coach—deliver rubric-grounded hints that accelerate mastery without leaking solutions.</p>
+        <dl class="case-study-meta">
+          <div class="meta-block">
+            <dt>Role</dt>
+            <dd>Principal architect, prompt governance, evaluation lead</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Timeline</dt>
+            <dd>2024 – present</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Toolkit</dt>
+            <dd>Python, PyTorch, LangChain, FAISS, OpenAI function calling, FastAPI, Superset</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Partners</dt>
+            <dd>Purdue Engineering Education, Physics education researchers, design-based implementation teams</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Opportunity</h2>
+        <p>Students often receive generic AI hints that either over-reveal answers or ignore disciplinary language. The MSAT_LP tutor grounds support in faculty-authored learning progressions (LPs) and rubric exemplars, ensuring each interaction advances a specific conceptual goal.</p>
+        <ul>
+          <li>Maintain fidelity to LP nodes while dynamically diagnosing student state.</li>
+          <li>Keep retrieval constrained to vetted artifacts with transparent version control.</li>
+          <li>Measure hint usefulness and mastery progression with the same rigor as assessment items.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Agentic architecture</h2>
+        <p>The tutor orchestrates three specialized agents, each with explicit contracts and guardrails.</p>
+        <ul>
+          <li><strong>Critic agent:</strong> Classifies the learner’s current LP node using a lightweight transformer fine-tuned on rubric exemplars and misconception statements.</li>
+          <li><strong>Retriever agent:</strong> Uses FAISS vector search with metadata filters (skill, misconception, modality) to source rubrics, PhET simulations, and instructor exemplars.</li>
+          <li><strong>Coach agent:</strong> Generates the next probing question or scaffold via rubric-constrained templates and programmatic validators (no direct answers, limited tokens, inclusive language).</li>
+          <li><strong>Observation loop:</strong> Every interaction logs to a structured store for offline policy replay and golden-set evaluation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Evaluation & governance</h2>
+        <p>Before students ever interact with the tutor, we replay historic transcripts and golden responses to stress-test retrieval quality and hint usefulness.</p>
+        <ul>
+          <li>Offline policy replay measures expected mastery gain, hint usefulness ratings, and rubric alignment.</li>
+          <li>Continuous evaluation harness scores retrieval precision/recall with human-validated labels.</li>
+          <li>Fairness dashboards track variation in hint counts, time-on-task, and mastery gains across demographics.</li>
+          <li>Versioned prompts and retrieval indexes enable safe rollback and auditable releases.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Impact</h2>
+        <ul>
+          <li>Improved step-level accuracy by 11% and reduced dwell time by 17% compared to baseline chatbots in controlled A/B tests.</li>
+          <li>Instructor trust increased thanks to transparent evidence chains linking hints to rubric statements.</li>
+          <li>Shared retrieval and guardrail stack now powers the physics lab agent and multimodal analytics feedback loop.</li>
+          <li>Preprint in preparation on agentic RAG tutors synthesizing these findings.</li>
+        </ul>
+        <p>The MSAT_LP tutor reframes AI assistance as a tightly governed partnership with educators rather than a generic chat experience.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <script>document.write(new Date().getFullYear())</script> Amirreza Mehrabi</div>
+  </footer>
+</body>
+</html>

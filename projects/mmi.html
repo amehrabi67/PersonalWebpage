@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multimodal Interview Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Newsreader:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html">Amirreza Mehrabi</a></div>
+      <nav>
+        <a href="../index.html#projects">All Projects</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-study-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#projects">← Back to projects</a>
+        <h1>Multimodal interview analytics</h1>
+        <p class="tagline">Synthesizing diarized speech, prosody, gesture, and gaze to deliver rubric-aligned coaching in real time.</p>
+        <dl class="case-study-meta">
+          <div class="meta-block">
+            <dt>Role</dt>
+            <dd>Machine learning lead, privacy architect</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Timeline</dt>
+            <dd>2022 – present</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Toolkit</dt>
+            <dd>PyTorch, Whisper ASR, Pyannote diarization, ViT, OpenCV, Arrow, Superset</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Partners</dt>
+            <dd>Career services, engineering interview labs, human factors researchers</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Context</h2>
+        <p>Interview readiness programs capture rich video and audio, yet feedback typically stops at surface comments. We set out to transform recordings into actionable, rubric-aligned insights while honoring privacy requirements and IRB protocols.</p>
+        <ul>
+          <li>Support evaluators with objective cues tied to rubric dimensions (communication, technical depth, collaboration).</li>
+          <li>Provide learners with time-stamped highlights they can revisit and rehearse.</li>
+          <li>Ensure only derived features (never raw media) persist beyond the coaching session.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Pipeline design</h2>
+        <ul>
+          <li><strong>Audio:</strong> Whisper transcribes and segments speech; pyannote diarization separates interviewer and candidate voices; prosodic features capture pitch, pace, and pauses.</li>
+          <li><strong>Vision:</strong> Vision transformers detect gesture categories, gaze direction, and head pose from sampled frames; optical flow handles subtle movements.</li>
+          <li><strong>Fusion:</strong> Cross-attention layers align verbal and non-verbal cues, producing embeddings that map to rubric criteria.</li>
+          <li><strong>Storage:</strong> Only embeddings and derived metrics are stored; raw video/audio purge immediately post-session.</li>
+        </ul>
+        <p>A privacy-first logging layer records model decisions, calibration stats, and consent flags to satisfy IRB review.</p>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Evaluation & delivery</h2>
+        <p>We evaluated the system with faculty raters and career coaches to ensure alignment with human judgement.</p>
+        <ul>
+          <li>Achieved Krippendorff’s α of 0.78 for communication and 0.74 for technical explanation against human scores.</li>
+          <li>Bootstrap confidence intervals surface rubric areas with insufficient training data.</li>
+          <li>Real-time dashboard streams key cues (eye contact, filler words, gesture balance) during coaching sessions.</li>
+          <li>Exports a concise, time-stamped playlist of highlight moments for learner reflection.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Impact</h2>
+        <ul>
+          <li>Cut manual review time in half for faculty reviewers while increasing consistency across raters.</li>
+          <li>Powered the multimodal feedback loop in the agentic RAG tutor, giving it awareness of non-verbal cues.</li>
+          <li>Established a privacy blueprint later reused by modality and tutoring services.</li>
+        </ul>
+        <p>Multimodal analytics turn interview recordings into precise coaching signals without compromising trust or privacy.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <script>document.write(new Date().getFullYear())</script> Amirreza Mehrabi</div>
+  </footer>
+</body>
+</html>

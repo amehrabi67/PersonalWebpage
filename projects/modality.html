@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Course Modality Recommender</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Newsreader:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html">Amirreza Mehrabi</a></div>
+      <nav>
+        <a href="../index.html#projects">All Projects</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-study-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#projects">← Back to projects</a>
+        <h1>Course modality recommender</h1>
+        <p class="tagline">Recommending online, hybrid, or in-person experiences using calibrated probability models, fairness audits, and advisor-facing evidence.</p>
+        <dl class="case-study-meta">
+          <div class="meta-block">
+            <dt>Role</dt>
+            <dd>Model lead, fairness architect</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Timeline</dt>
+            <dd>2022 – present</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Toolkit</dt>
+            <dd>Python, XGBoost, SHAP, Platt scaling, Evidently, Superset, Looker</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Partners</dt>
+            <dd>Academic advising, institutional research, accessibility services</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Objectives</h2>
+        <p>Students and advisors needed a principled way to match individuals to course modalities that fit their preferences and lead to success. The system had to avoid leakage from future data, respect equity targets, and offer transparent reasoning for every recommendation.</p>
+        <ul>
+          <li>Predict modality outcomes (GPA, completion, engagement) under multiple interventions.</li>
+          <li>Expose calibrated probabilities and risk scenarios to support shared decision-making.</li>
+          <li>Embed fairness constraints that adjust thresholds per demographic parity agreements.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Modeling & evaluation</h2>
+        <ul>
+          <li>Feature pipelines blend LMS activity, advising notes, and historical modality performance with strict leakage audits.</li>
+          <li>XGBoost models paired with Platt scaling ensure well-calibrated probabilities; SHAP explanations surface top drivers.</li>
+          <li>Evidently monitors drift and fairness; golden validation sets simulate registration cycles to test for bias.</li>
+          <li>Scenario planner quantifies uplift versus risk when recommending alternative modalities.</li>
+        </ul>
+        <p>All predictions flow through an advisor dashboard where scenarios can be adjusted and annotated before sharing with students.</p>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Impact</h2>
+        <ul>
+          <li>Improved modality-course match satisfaction by 12 percentage points across pilot cohorts.</li>
+          <li>Reduced advisor prep time thanks to auto-generated talking points tied to SHAP explanations.</li>
+          <li>Institutional research adopted the fairness governance template for other student-success models.</li>
+          <li>Published in <strong>Information (2024)</strong>, detailing the modeling and equity guardrails.</li>
+        </ul>
+        <p>The recommender reframes course selection as a shared, data-informed conversation anchored in transparency.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <script>document.write(new Date().getFullYear())</script> Amirreza Mehrabi</div>
+  </footer>
+</body>
+</html>

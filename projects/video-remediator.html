@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skill-Video Remediator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Newsreader:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="logo"><a href="../index.html">Amirreza Mehrabi</a></div>
+      <nav>
+        <a href="../index.html#projects">All Projects</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="case-study-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#projects">← Back to projects</a>
+        <h1>Skill-video remediator</h1>
+        <p class="tagline">Selecting LP-aligned micro-videos under time budgets to maximize expected skill gain with transparent attribution.</p>
+        <dl class="case-study-meta">
+          <div class="meta-block">
+            <dt>Role</dt>
+            <dd>Architect, ranking scientist, service owner</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Timeline</dt>
+            <dd>2021 – present</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Toolkit</dt>
+            <dd>Python, PyTorch, Sentence Transformers, Faust, FastAPI, Redis</dd>
+          </div>
+          <div class="meta-block">
+            <dt>Partners</dt>
+            <dd>STEM learning centers, learning progression authors, tutoring coordinators</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Mandate</h2>
+        <p>Learners often face content overload when remediating skills. We needed a recommender that surfaces just enough video instruction to fill gaps without exhausting time budgets, while aligning with the same LPs used in tutoring and assessments.</p>
+        <ul>
+          <li>Map every video to LP skills via embeddings and expert annotations.</li>
+          <li>Optimize sequence selection under time budgets and prerequisite constraints.</li>
+          <li>Explain why each recommendation appears and how it supports mastery.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Ranking engine</h2>
+        <ul>
+          <li>Sentence Transformer embeddings combined with expert tags yield skill scores; calibration ensures consistency across upload batches.</li>
+          <li>Optimization objective maximizes expected mastery gain minus time cost using a constrained knapsack formulation.</li>
+          <li>Attribution service surfaces the top evidence sentences and skill alignments for each recommended video.</li>
+          <li>Redis-backed embedding cache keeps FastAPI inference latency below 70 ms per request.</li>
+        </ul>
+        <p>Offline replay with doubly-robust estimators validates uplift, while Faust streams log feedback for continuous learning.</p>
+      </div>
+    </section>
+
+    <section class="case-study-section">
+      <div class="container">
+        <h2>Impact</h2>
+        <ul>
+          <li>Raised post-remediation mastery by 9–14 percentage points across pilot cohorts.</li>
+          <li>Cut average remediation time from 35 to 22 minutes through time-budget optimization.</li>
+          <li>Reports integrate with MSAT_LP tutor and CD-CAT dashboards for unified learner profiles.</li>
+        </ul>
+        <p>The remediator makes targeted practice achievable, delivering the right media at the right depth within institutional guardrails.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <script>document.write(new Date().getFullYear())</script> Amirreza Mehrabi</div>
+  </footer>
+</body>
+</html>
